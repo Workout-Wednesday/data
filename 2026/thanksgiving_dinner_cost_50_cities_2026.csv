@@ -1,0 +1,51 @@
+rank,city,state,cost_usd
+1,Milwaukee,WI,134.11
+2,Portland,ME,124.39
+3,Philadelphia,PA,124.34
+4,Cheyenne,WY,124.32
+5,Newark,NJ,124.22
+6,Hartford,CT,123.55
+7,Honolulu,HI,123.37
+8,Salt Lake City,UT,123.36
+9,Fargo,ND,123.11
+10,Virginia Beach,VA,123.05
+11,Manchester,NH,123.01
+12,Providence,RI,122.97
+13,Jackson,MS,122.95
+14,Minneapolis,MN,122.90
+15,Boston,MA,122.59
+16,Baltimore,MD,122.02
+17,Wichita,KS,121.87
+17,Kansas City,MO,121.87
+19,Burlington,VT,121.41
+20,Anchorage,AK,120.68
+21,Wilmington,DE,120.67
+22,Denver,CO,118.17
+23,Little Rock,AR,117.49
+24,Des Moines,IA,117.10
+25,Omaha,NE,115.63
+26,Seattle,WA,115.23
+27,Sioux Falls,SD,114.28
+28,Phoenix,AZ,114.02
+29,Portland,OR,113.73
+30,New Orleans,LA,113.31
+31,Billings,MT,113.11
+32,Detroit,MI,112.92
+32,New York City,NY,112.92
+34,Atlanta,GA,112.54
+34,Oklahoma City,OK,112.54
+36,Boise,ID,112.26
+37,Indianapolis,IN,112.10
+38,Nashville,TN,111.83
+39,Charleston,WV,111.71
+40,Albuquerque,NM,111.35
+40,Louisville,KY,111.35
+42,Los Angeles,CA,111.29
+43,Charlotte,NC,111.14
+44,Columbus,OH,110.61
+45,Charleston,SC,110.40
+46,Chicago,IL,109.70
+47,Houston,TX,108.92
+48,Las Vegas,NV,108.07
+49,Jacksonville,FL,107.76
+50,Huntsville,AL,101.58
